@@ -1,0 +1,21 @@
+Welcome to the IEEE-Coding-WC-2022 wiki!
+# Week 0 
+## Getting Started with C++
+### Resources 
+1) https://www.hackerrank.com/domains/cpp
+2) https://www.geeksforgeeks.org/c-plus-plus/
+
+
+
+
+After going through all the resources, make sure you're clear with the following topics
+### Checklist 
+1) Datatypes and Operators
+2) Loops and their applications (for, while, do while)
+3) Conditionals (If else.....)
+4) Functions
+5) Arrays and Vectors 
+7) Strings
+8) Pointers and Iterators
+9) Basic c++ inbuilt functions
+
