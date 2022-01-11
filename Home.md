@@ -15,8 +15,9 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 
 
 
-After going through all the resources, make sure you're clear with the following topics
-### Checklist 
+
+## Checklist 
+After going through all the resources, make sure you're clear with the following topics:
 1) Datatypes and Operators
 2) Loops and their applications (for, while, do while)
 3) Conditionals (If else.....)
