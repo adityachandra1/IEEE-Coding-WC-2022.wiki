@@ -11,6 +11,7 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 ## Getting Started with Java
 ### Resources 
 1) https://youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q - Java Complete Course
+2) https://www.hackerrank.com/domains/java - Java Basics
 
 
 
