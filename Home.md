@@ -25,5 +25,10 @@ After going through all the resources, make sure you're clear with the following
 5) Arrays and Vectors 
 7) Strings
 8) Pointers and Iterators
-9) Basic c++ inbuilt functions
+9) Basic C++ inbuilt functions
+
+## Bonus Task
+Try solving the following questions if you're done with the basics
+1) https://www.codechef.com/problems/RECTANGL 
+2) https://codeforces.com/problemset/problem/1353/B
 
