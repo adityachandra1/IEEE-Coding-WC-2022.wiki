@@ -2,9 +2,10 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 # Week 0 
 ## Getting Started with C++
 ### Resources 
-1) https://www.hackerrank.com/domains/cpp
-2) https://www.geeksforgeeks.org/c-plus-plus/
-
+1) https://www.educative.io/blog/c-is-a-good-first-language-to-learn
+2) https://www.hackerrank.com/domains/cpp
+3) https://www.geeksforgeeks.org/c-plus-plus/
+4) 
 
 
 
