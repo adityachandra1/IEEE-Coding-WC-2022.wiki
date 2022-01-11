@@ -8,6 +8,10 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 4) https://youtu.be/EvYmTCx9BFs - Pointers
 5) https://youtu.be/vLnPwxZdW4Y
 
+## Getting Started with Java
+### Resources 
+1) https://youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q 
+
 
 
 After going through all the resources, make sure you're clear with the following topics
