@@ -5,7 +5,7 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 1) https://www.educative.io/blog/c-is-a-good-first-language-to-learn
 2) https://www.hackerrank.com/domains/cpp
 3) https://www.geeksforgeeks.org/c-plus-plus/
-4) 
+4) https://youtu.be/EvYmTCx9BFs - Pointers
 
 
 
