@@ -22,9 +22,9 @@ After going through all the resources, make sure you're clear with the following
 2) Loops and their applications (for, while, do while)
 3) Conditionals (If else.....)
 4) Functions
-5) Arrays and Vectors 
+5) Arrays and Vectors (important)
 7) Strings
-8) Pointers and Iterators
+8) Pointers and Iterators (important)
 9) Basic C++ inbuilt functions
 
 ## Setup and Installation
