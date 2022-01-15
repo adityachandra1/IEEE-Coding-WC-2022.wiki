@@ -27,8 +27,10 @@ After going through all the resources, make sure you're clear with the following
 8) Pointers and Iterators
 9) Basic C++ inbuilt functions
 
-## Other Resources
-1) https://youtu.be/j8nAHeVKL08 - C++ Enviroment Setup and VSCode Installation
+## Setup and Installation
+1) https://code.visualstudio.com/docs/cpp/config-mingw
+2) https://youtu.be/j8nAHeVKL08 - C++ Enviroment Setup and VSCode Installation 
+
 ## Bonus Task
 Try solving the following questions if you're done with the basics
 1) https://www.codechef.com/problems/RECTANGL 
