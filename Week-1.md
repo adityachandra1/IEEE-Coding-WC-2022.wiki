@@ -1,0 +1,17 @@
+# Week 1
+## Time Complexity and Space Complexity
+### Resources 
+1) https://www.youtube.com/watch?v=D6xkbGLQesk&ab_channel=CSDojo (Time Complexity)
+2) https://www.freecodecamp.org/news/big-o-notation-why-it-matters-and-why-it-doesnt-1674cfa8a23c/
+3) https://usaco.guide/bronze/time-comp?lang=cpp
+
+## Fast I/O in C++
+### Resources 
+1) https://usaco.guide/general/fast-io?lang=cpp
+2) https://www.geeksforgeeks.org/fast-io-for-competitive-programming/
+
+## Checklist 
+After going through the resources make sure you're clear with:
+1. Big O, Omega and Theta Notations
+2. Logarithmic Time Complexities
+3. Space Complexity
