@@ -1,38 +1,22 @@
 Welcome to the IEEE-Coding-WC-2022 wiki!
-# Week 0 
-## Getting Started with C++
+
+### [Week 0: Getting Started with C++](https://github.com/adityachandra1/IEEE-Coding-WC-2022/wiki/Week-0) 
+# Week 1
+## Time Complexity and Space Complexity
 ### Resources 
-1) https://www.educative.io/blog/c-is-a-good-first-language-to-learn
-2) https://www.hackerrank.com/domains/cpp
-3) https://www.geeksforgeeks.org/c-plus-plus/
-4) https://youtu.be/EvYmTCx9BFs - Pointers
-5) https://youtu.be/vLnPwxZdW4Y - C++ Crash Course
+1) https://www.youtube.com/watch?v=D6xkbGLQesk&ab_channel=CSDojo (Time Complexity)
+2) https://www.freecodecamp.org/news/big-o-notation-why-it-matters-and-why-it-doesnt-1674cfa8a23c/
+3) https://usaco.guide/bronze/time-comp?lang=cpp
 
-## Getting Started with Java
+## Fast I/O in C++
 ### Resources 
-1) https://youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q - Java Complete Course
-2) https://www.hackerrank.com/domains/java - Java Basics
-
-
-
+1) https://usaco.guide/general/fast-io?lang=cpp
+2) https://www.geeksforgeeks.org/fast-io-for-competitive-programming/
 
 ## Checklist 
-After going through all the resources, make sure you're clear with the following topics:
-1) Datatypes and Operators
-2) Loops and their applications (for, while, do while)
-3) Conditionals (If else.....)
-4) Functions
-5) Arrays and Vectors (important)
-7) Strings
-8) Pointers and Iterators (important)
-9) Basic C++ inbuilt functions
+After going through the resources make sure you're clear with:
+1. Big O, Omega and Theta Notations
+2. Logarithmic Time Complexities
+3. Space Complexity
 
-## Setup and Installation
-1) https://code.visualstudio.com/docs/cpp/config-mingw
-2) https://youtu.be/j8nAHeVKL08 - C++ Enviroment Setup and VSCode Installation 
-
-## Bonus Task
-Try solving the following questions if you're done with the basics
-1) https://www.codechef.com/problems/RECTANGL 
-2) https://codeforces.com/problemset/problem/1353/B
 
