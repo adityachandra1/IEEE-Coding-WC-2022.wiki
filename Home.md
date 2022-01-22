@@ -1,6 +1,7 @@
 Welcome to the IEEE-Coding-WC-2022 wiki!
 
-### [Week 0: Getting Started with C++](https://github.com/adityachandra1/IEEE-Coding-WC-2022/wiki/Week-0) 
+**[Week 0: Getting Started with C++](https://github.com/adityachandra1/IEEE-Coding-WC-2022/wiki/Week-0)**
+
 # Week 1
 ## Time Complexity and Space Complexity
 ### Resources 
