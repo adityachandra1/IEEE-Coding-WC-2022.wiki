@@ -1,4 +1,4 @@
-# Week 0 
+# Week 0
 ## Getting Started with C++
 ### Resources 
 1) https://www.educative.io/blog/c-is-a-good-first-language-to-learn
