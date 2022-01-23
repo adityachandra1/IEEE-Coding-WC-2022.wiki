@@ -9,6 +9,7 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 2) https://www.freecodecamp.org/news/big-o-notation-why-it-matters-and-why-it-doesnt-1674cfa8a23c/
 3) https://usaco.guide/bronze/time-comp?lang=cpp
 4) https://www.geeksforgeeks.org/overcome-time-limit-exceedtle/
+5) https://www.khanacademy.org/computing/computer-science/algorithms#asymptotic-notation
 
 ## Fast I/O in C++
 ### Resources 
