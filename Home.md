@@ -10,6 +10,7 @@ Welcome to the IEEE-Coding-WC-2022 wiki!
 3) https://usaco.guide/bronze/time-comp?lang=cpp
 4) https://www.geeksforgeeks.org/overcome-time-limit-exceedtle/
 5) https://www.khanacademy.org/computing/computer-science/algorithms#asymptotic-notation
+6)https://www.geeksforgeeks.org/g-fact-86/ Space Complexity
 
 ## Fast I/O in C++
 ### Resources 
