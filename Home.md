@@ -6,11 +6,13 @@
 
 ### Resources
 1. https://www.geeksforgeeks.org/euclidean-algorithms-basic-and-extended/  (GCD) 
-2. https://usaco.guide/gold/divisibility?lang=cpp 
-3. https://www.geeksforgeeks.org/prime-numbers/
-4. https://www.geeksforgeeks.org/sieve-of-eratosthenes/
-5. https://codeforces.com/blog/entry/72527 (Modular Arithmetic)
-6. https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/ (Fibonacci)
+2. https://www.geeksforgeeks.org/prime-numbers/
+3. https://www.geeksforgeeks.org/sieve-of-eratosthenes/
+4. https://codeforces.com/blog/entry/72527 (Modular Arithmetic)
+5. https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/ (Fibonacci)
+6. https://usaco.guide/gold/divisibility?lang=cpp 
+
+
 
 ## Sieve of Eratosthenes
 ![Sieve of Eratosthenes](https://camo.githubusercontent.com/650c4af76b41a671ed5a29c047dff35c5b550521140ca283a36dbfd665229af5/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f622f62392f53696576655f6f665f457261746f737468656e65735f616e696d6174696f6e2e676966)
