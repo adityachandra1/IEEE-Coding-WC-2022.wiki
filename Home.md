@@ -1,3 +1,6 @@
+**[Week 0: Getting Started with C++](https://github.com/adityachandra1/IEEE-Coding-WC-2022/wiki/Week-0)**
+
+**[Week 1: Space and Time Complexity](https://github.com/adityachandra1/IEEE-Coding-WC-2022/wiki/Week-1)**
 # Week 2
 ## Number Theory
 
