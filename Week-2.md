@@ -27,3 +27,5 @@ After going through the resources, make sure you are comfortable with
 ## Week-2 problems
 1. https://www.codechef.com/problems/CRDGAME3
 2. http://codeforces.com/problemset/problem/233/A
+3. https://www.codechef.com/problems/ADDNDIV
+4. https://www.codechef.com/problems/SPCTRIPS
