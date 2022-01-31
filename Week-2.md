@@ -23,3 +23,7 @@ After going through the resources, make sure you are comfortable with
 3. Sieve of Eratosthenes
 4. Modular Arithmetic (Properties and MOD 10^9 + 7) 
 5. Fibonacci Numbers (Space and Time Optimized O(N) approach)
+
+## Week-2 problems
+https://www.codechef.com/problems/CRDGAME3
+http://codeforces.com/problemset/problem/233/A
