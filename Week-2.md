@@ -25,5 +25,5 @@ After going through the resources, make sure you are comfortable with
 5. Fibonacci Numbers (Space and Time Optimized O(N) approach)
 
 ## Week-2 problems
-1.https://www.codechef.com/problems/CRDGAME3
-2.http://codeforces.com/problemset/problem/233/A
+1. https://www.codechef.com/problems/CRDGAME3
+2. http://codeforces.com/problemset/problem/233/A
